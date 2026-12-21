@@ -1,0 +1,15 @@
+# Vivado project folders and junk (keep RTL and XDC outside these)
+**/vivado/
+.Xil/
+*.jou
+*.log
+*.str
+webtalk*
+usage_statistics_webtalk.*
+
+# Simulation output
+*.vcd
+*.fst
+*.vvp
+a.out
+obj_dir/
